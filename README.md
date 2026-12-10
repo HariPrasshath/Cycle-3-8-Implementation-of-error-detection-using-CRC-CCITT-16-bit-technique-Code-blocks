@@ -1,15 +1,16 @@
 # 8 Implementation of error detection using CRC CCITT [16 bit] technique
 
 # CRC-16 Bit Error Detection 
-
-## 🧠 AIM
+# Hari Prasshath K K
+# 212223060077
+##  AIM
 To write a program for error detection using the Cyclic Redundancy Check (CRC-16 bit) technique.
 
-## 🛠️ EQUIPMENTS REQUIRED
+##  EQUIPMENTS REQUIRED
 1. Personal Computer  
 2. C++ Compiler
 
-## 📋 ALGORITHM
+##  ALGORITHM
 1. Open Code::Blocks application and create a new file.  
 2. Type the code provided below.  
 3. Save the file with a `.c` extension in the desired location.  
@@ -17,7 +18,7 @@ To write a program for error detection using the Cyclic Redundancy Check (CRC-16
 5. Provide polynomial values to generate the output polynomial using the CRC error detection technique.  
 6. The output polynomial is obtained through this technique.
 
-## 💻 PROGRAM
+##  PROGRAM
 
 ```c
 #include<stdio.h>
@@ -75,12 +76,11 @@ void main() {
 
 
 }
+```
+##  OUTPUT
 
-## 💻 OUTPUT
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/89ba12aa-7cd9-4567-8e50-6c66b8e47deb" />
 
-<img width="724" height="331" alt="image" src="https://github.com/user-attachments/assets/1f5d9e2b-ad28-4b27-8d96-a50fc26f9752" />
-
-
-
-
+# Result:
+Thus the error detection using CRC-CCITT[16 bit] technique is implemented and the output is obtained and verified successfully.
 
